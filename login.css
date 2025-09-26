@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  background: url('images/scc.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.login-form {
+  background: #fff;
+  padding: 30px;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  width: 320px;
+  height: 345px;
+}
+.login-form h1 {
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: maroon;
+}
+.login-form input {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 20px;
+  border: 1px solid #800000;
+  font-size: 14px;
+}
+.login-form button {
+  width: 105%;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  background-color: maroon;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.login-form button:hover {
+  background-color: #E8B5B8;
+  color: #800000;
+  font-weight: bold;
+  border: 1px solid #800000;
+}
+.logo {
+  background: maroon;
+  padding: 30px;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.logo img {
+  height: 340px;
+  object-fit: contain;
+}
+.message {
+  margin-bottom: 10px;
+  font-size: 14px;
+  min-height: 18px;
+  text-align: center;
+}
+.error {
+  color: red;
+}
+.register-link {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: black;
+  font-weight: bold;
+}
+.register-link a {
+  color: #800000;
+  text-decoration: none;
+}
+.register-link a:hover {
+  text-decoration: underline;
+}
